@@ -12,6 +12,7 @@ disafronov/python-logging-objects-with-schema
 disafronov/run-ansible-inventory
 disafronov/semantic-docker-template
 disafronov/semantic-shell-template
+disafronov/simple-sandbox
 disafronov/template_sync-template
 disafronov/update_lists-template
 disafronov/upgrade-flux2-pr
