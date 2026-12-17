@@ -5,7 +5,6 @@ disafronov/get-ansible-changed-inventories
 disafronov/get-flux2-directories
 disafronov/git-release-updater
 disafronov/local-test
-disafronov/nginx-http2https-redirect
 disafronov/omniroute-hybrid-setup
 disafronov/openclaw-assistant
 disafronov/opencode-worker
