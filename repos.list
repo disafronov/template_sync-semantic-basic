@@ -11,6 +11,7 @@ disafronov/ptrace-ism
 disafronov/python-logging-objects-with-schema
 disafronov/run-ansible-inventory
 disafronov/semantic-docker-template
+disafronov/semantic-npm-template
 disafronov/semantic-shell-template
 disafronov/simple-sandbox
 disafronov/template_sync-template
