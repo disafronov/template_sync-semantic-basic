@@ -2,3 +2,4 @@
 .github/workflows/
 .github/workflows/semantic.yml
 .github/workflows/assign-pr.yml
+.github/workflows/review-pr.yml
