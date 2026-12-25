@@ -12,6 +12,7 @@ disafronov/opencode-worker
 disafronov/ptrace-ism
 disafronov/python-logging-objects-with-schema
 disafronov/run-ansible-inventory
+disafronov/semantic-debian-template
 disafronov/semantic-docker-template
 disafronov/semantic-npm-template
 disafronov/semantic-shell-template
