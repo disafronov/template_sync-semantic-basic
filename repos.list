@@ -15,6 +15,7 @@ disafronov/run-ansible-inventory
 disafronov/semantic-debian-template
 disafronov/semantic-docker-template
 disafronov/semantic-npm-template
+disafronov/semantic-pypi-template
 disafronov/semantic-shell-template
 disafronov/simple-sandbox
 disafronov/template_sync-template
