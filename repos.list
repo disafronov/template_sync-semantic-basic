@@ -1,6 +1,5 @@
 disafronov/ansible_project-template
 disafronov/ansible_role-template
-disafronov/django-telegram-q2
 disafronov/get-ansible-changed-inventories
 disafronov/get-flux2-directories
 disafronov/git-release-updater
@@ -10,7 +9,6 @@ disafronov/omniroute-hybrid-setup
 disafronov/openclaw-assistant
 disafronov/opencode-worker
 disafronov/ptrace-ism
-disafronov/python-logging-objects-with-schema
 disafronov/run-ansible-inventory
 disafronov/semantic-debian-template
 disafronov/semantic-docker-template
